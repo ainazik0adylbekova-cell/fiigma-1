@@ -1,0 +1,78 @@
+body {
+  background: pink;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.main {
+  display: flex;
+  justify-content: center;
+  margin-top: 100px;
+}
+.img {
+  background-image: url("https://img5.lalafo.com/i/posters/api/e1/5e/85/miss-dior-eau-de-parfum-2021-vypusen-v-2021-godu-id-68067816-801779914.jpeg");
+  width: 500px;
+  height: 800px;
+  background-size: cover;
+  border-top-left-radius: 20px;
+  border-bottom-left-radius: 20px;
+  padding-top: 500px;
+}
+.input {
+  background-color: white;
+  width: 500px;
+  height: 800px;
+  padding-left: 50px;
+  padding-top: 50px;
+  border-top-right-radius: 20px;
+  border-bottom-right-radius: 20px;
+  line-height: 3;
+}
+.img h3 {
+  padding-left: 30px;
+  color: rgb(37, 36, 41);
+  font-size: 37px;
+}
+.img h2 {
+  color: rgb(37, 36, 41);
+  font-size: 37px;
+  padding-top: 50px;
+  padding-left: 270px;
+}
+.input h3 {
+  color: rgba(59, 54, 54, 0.518);
+}
+.input input {
+  width: 300px;
+  height: 50px;
+  padding-left: 20px;
+  font-size: 20px;
+  border-radius: 5px;
+  font-weight: 100;
+  color: rgba(59, 54, 54, 0.518);
+}
+.chek {
+  display: flex;
+  gap: 20px;
+}
+.chek input {
+  width: 20px;
+}
+.by a {
+  font-weight: 800;
+  color: blue;
+  font-size: 20px;
+}
+.input button {
+  width: 300px;
+  height: 40px;
+  background: blue;
+  color: white;
+  border-radius: 10px;
+  font-size: 20px;
+  border: none;
+}

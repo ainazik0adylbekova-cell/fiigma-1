@@ -1,0 +1,58 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.container {
+  width: 100%;
+  max-width: 1080px;
+  margin: 0 auto;
+}
+.header {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 30px;
+  margin-bottom: 30px;
+}
+.info {
+  display: flex;
+  gap: 50px;
+}
+h3 {
+  font-size: 30px;
+  font-weight: 100;
+}
+.img img {
+  width: 100%;
+}
+.blog {
+  display: flex;
+  justify-content: space-between;
+}
+.villa img {
+  width: 500px;
+}
+.pro h3 {
+  margin-top: 200px;
+  margin-bottom: 70px;
+}
+.villa h3 {
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+.footer {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 100px;
+  margin-bottom: 100px;
+}
+.pass {
+  display: flex;
+  gap: 80px;
+}
+h5 {
+  font-size: 25px;
+  font-weight: 200;
+}
